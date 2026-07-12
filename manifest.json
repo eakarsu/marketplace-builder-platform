@@ -1,0 +1,30 @@
+{
+  "id": "marketplace-builder-platform",
+  "title": "Marketplace Builder Platform App",
+  "industry": "Retail, Commerce & Consumer",
+  "industryId": "retail-commerce-consumer",
+  "specialization": "Marketplace Builder Platform",
+  "sourcePlatformGroup": "retail-ecommerce-platform",
+  "sources": [
+    "AIAuctionHousePlatform",
+    "AIEquipmentRentalPlatform",
+    "AIMarketplaceBuilderPlatform",
+    "AIVirtualShowroomBuilder"
+  ],
+  "featureCount": 196,
+  "candidateFeatureCount": 302,
+  "eliminatedSimilarFeatures": 106,
+  "evidenceCount": 496,
+  "aiPageCount": 1,
+  "sourceAIPageCount": 1,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 3,
+    "seededTables": 48,
+    "seededRows": 734
+  },
+  "visibleFeatureCount": 42,
+  "featureVisibilityMode": "seeded-or-ai"
+}
