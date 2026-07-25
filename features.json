@@ -24,6 +24,74 @@
     ]
   },
   {
+    "name": "Adapter Events",
+    "canonicalKey": "adapter event",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/adapter-events"
+    ],
+    "sourceProjects": [
+      "AIEquipmentRentalPlatform"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/marketplace-builder-platform"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "backend/routes/governedRentals.js:6",
+        "route": "/adapter-events",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      }
+    ]
+  },
+  {
+    "name": "Agentic Marketplace Search",
+    "canonicalKey": "agentic marketplace search",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/agentic-marketplace-search",
+      "/ai/agentic-marketplace-search"
+    ],
+    "sourceProjects": [
+      "AIEquipmentRentalPlatform"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/marketplace-builder-platform"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "backend/routes/aiNew.js:560",
+        "route": "/agentic-marketplace-search",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/App.jsx:128",
+        "route": "/ai/agentic-marketplace-search",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/pages/AICenter.jsx:25",
+        "route": "/ai/agentic-marketplace-search",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      }
+    ]
+  },
+  {
     "name": "AI Agentic Marketplace Search",
     "canonicalKey": "agentic ai marketplace search",
     "aliases": [],
@@ -362,6 +430,166 @@
     ]
   },
   {
+    "name": "AI Insights",
+    "canonicalKey": "ai insight",
+    "aliases": [
+      "AI Insights Page"
+    ],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/AIInsights",
+      "/AIInsightsPage",
+      "/ai-insights"
+    ],
+    "sourceProjects": [
+      "AICommercialCleaningOperations",
+      "AIEquipmentRentalPlatform",
+      "AIFitnessCoach",
+      "AIPersonalWardrobeOrganizer",
+      "AIPricingOptimizer",
+      "cateringService"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/commercial-cleaning-operations",
+      "retail-commerce-consumer/marketplace-builder-platform",
+      "retail-commerce-consumer/personal-stylist",
+      "retail-commerce-consumer/pet-health-monitor",
+      "retail-commerce-consumer/pricing-optimizer",
+      "retail-commerce-consumer/recipe-meal-planner"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "AICommercialCleaningOperations",
+        "path": "frontend/src/components/Navbar.js:33",
+        "route": "",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICommercialCleaningOperations",
+        "path": "frontend/src/App.js:71",
+        "route": "/ai-insights",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICommercialCleaningOperations",
+        "path": "frontend/src/components/Navbar.js:33",
+        "route": "/ai-insights",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICommercialCleaningOperations",
+        "path": "frontend/src/pages/AIInsightsPage.js",
+        "route": "/AIInsightsPage",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIFitnessCoach",
+        "path": "client/src/components/Sidebar.js:33",
+        "route": "",
+        "originApp": "retail-commerce-consumer/pet-health-monitor"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIFitnessCoach",
+        "path": "client/src/App.js:126",
+        "route": "/ai-insights",
+        "originApp": "retail-commerce-consumer/pet-health-monitor"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIFitnessCoach",
+        "path": "client/src/components/Sidebar.js:33",
+        "route": "/ai-insights",
+        "originApp": "retail-commerce-consumer/pet-health-monitor"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/components/Sidebar.jsx:41",
+        "route": "",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/App.jsx:129",
+        "route": "/ai-insights",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/components/Sidebar.jsx:41",
+        "route": "/ai-insights",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/pages/AIInsights.jsx",
+        "route": "/AIInsights",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPersonalWardrobeOrganizer",
+        "path": "frontend/src/App.js:108",
+        "route": "/ai-insights",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPersonalWardrobeOrganizer",
+        "path": "frontend/src/pages/AIInsightsPage.js",
+        "route": "/AIInsightsPage",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPricingOptimizer",
+        "path": "frontend/src/App.js:84",
+        "route": "/ai-insights",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPricingOptimizer",
+        "path": "frontend/src/components/Layout.js:23",
+        "route": "/ai-insights",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPricingOptimizer",
+        "path": "frontend/src/pages/AIInsights.js",
+        "route": "/AIInsights",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPricingOptimizer",
+        "path": "frontend/src/pages/Dashboard.js:171",
+        "route": "/ai-insights",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "cateringService",
+        "path": "frontend/src/pages/AIInsights.jsx",
+        "route": "/AIInsights",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      }
+    ]
+  },
+  {
     "name": "AI Insurance Advisor",
     "canonicalKey": "advisor ai insurance",
     "aliases": [],
@@ -519,7 +747,7 @@
   },
   {
     "name": "AI Results History",
-    "canonicalKey": "ai history results",
+    "canonicalKey": "ai history result",
     "aliases": [],
     "kinds": [
       "page"
@@ -656,48 +884,6 @@
     ]
   },
   {
-    "name": "Agentic Marketplace Search",
-    "canonicalKey": "agentic marketplace search",
-    "aliases": [],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/agentic-marketplace-search",
-      "/ai/agentic-marketplace-search"
-    ],
-    "sourceProjects": [
-      "AIEquipmentRentalPlatform"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/marketplace-builder-platform"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIEquipmentRentalPlatform",
-        "path": "backend/routes/aiNew.js:560",
-        "route": "/agentic-marketplace-search",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIEquipmentRentalPlatform",
-        "path": "frontend/src/App.jsx:128",
-        "route": "/ai/agentic-marketplace-search",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIEquipmentRentalPlatform",
-        "path": "frontend/src/pages/AICenter.jsx:25",
-        "route": "/ai/agentic-marketplace-search",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      }
-    ]
-  },
-  {
     "name": "Appraisals",
     "canonicalKey": "appraisal",
     "aliases": [
@@ -784,7 +970,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:82",
+        "path": "client/src/App.jsx:85",
         "route": "/artryons",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -838,14 +1024,14 @@
     ]
   },
   {
-    "name": "Auctions Page",
-    "canonicalKey": "auctions",
+    "name": "Auction Operations Readiness",
+    "canonicalKey": "auction operation readiness",
     "aliases": [],
     "kinds": [
-      "page"
+      "api"
     ],
     "routes": [
-      "/AuctionsPage"
+      "/auction-operations-readiness"
     ],
     "sourceProjects": [
       "AIAuctionHousePlatform"
@@ -855,10 +1041,10 @@
     ],
     "evidence": [
       {
-        "kind": "page",
+        "kind": "api",
         "sourceProject": "AIAuctionHousePlatform",
-        "path": "frontend/src/pages/AuctionsPage.js",
-        "route": "/AuctionsPage",
+        "path": "backend/routes/runtimeAi.js:6",
+        "route": "/auction-operations-readiness",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
     ]
@@ -1060,20 +1246,30 @@
     "canonicalKey": "bids",
     "aliases": [],
     "kinds": [
+      "api",
       "navigation",
       "page"
     ],
     "routes": [
       "/Bids",
-      "/bids"
+      "/bids",
+      "/lots/:id/bids"
     ],
     "sourceProjects": [
+      "AIAuctionHousePlatform",
       "AIEquipmentRentalPlatform"
     ],
     "consolidatedFromApps": [
       "retail-commerce-consumer/marketplace-builder-platform"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAuctionHousePlatform",
+        "path": "backend/routes/governedAuction.js:5",
+        "route": "/lots/:id/bids",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIEquipmentRentalPlatform",
@@ -1245,32 +1441,6 @@
     ]
   },
   {
-    "name": "Campaigns Page",
-    "canonicalKey": "campaigns",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/CampaignsPage"
-    ],
-    "sourceProjects": [
-      "AIAuctionHousePlatform"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/marketplace-builder-platform"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAuctionHousePlatform",
-        "path": "frontend/src/pages/CampaignsPage.js",
-        "route": "/CampaignsPage",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      }
-    ]
-  },
-  {
     "name": "Catalog",
     "canonicalKey": "catalog",
     "aliases": [
@@ -1281,15 +1451,25 @@
     ],
     "routes": [
       "/CatalogPage",
-      "/catalog"
+      "/catalog",
+      "/locations/:locationId/catalog"
     ],
     "sourceProjects": [
-      "AIAuctionHousePlatform"
+      "AIAuctionHousePlatform",
+      "pos"
     ],
     "consolidatedFromApps": [
+      "retail-commerce-consumer/inventory-forecasting",
       "retail-commerce-consumer/marketplace-builder-platform"
     ],
     "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pos",
+        "path": "src/routes/operations.ts:126",
+        "route": "/locations/:locationId/catalog",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
       {
         "kind": "page",
         "sourceProject": "AIAuctionHousePlatform",
@@ -1359,7 +1539,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:115",
+        "path": "client/src/App.jsx:118",
         "route": "/cf-3d-model-auto-generation-from-product-photos",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
@@ -1386,7 +1566,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:113",
+        "path": "client/src/App.jsx:116",
         "route": "/cf-competitor-showroom-analysis-adapting-layouts",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -1420,7 +1600,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:112",
+        "path": "client/src/App.jsx:115",
         "route": "/cf-customer-journey-heatmap-visualizing-dwell-time",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -1435,7 +1615,7 @@
   },
   {
     "name": "Cf Personalized Product Recommendations From Browsing Behavior",
-    "canonicalKey": "behavior browsing cf from personalized product recommendations",
+    "canonicalKey": "behavior browsing cf from personalized product recommendation",
     "aliases": [],
     "kinds": [
       "page"
@@ -1454,7 +1634,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:110",
+        "path": "client/src/App.jsx:113",
         "route": "/cf-personalized-product-recommendations-from-browsing-behavior",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -1488,7 +1668,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:114",
+        "path": "client/src/App.jsx:117",
         "route": "/cf-seasonal-layout-promotion-recommender",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -1522,7 +1702,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:111",
+        "path": "client/src/App.jsx:114",
         "route": "/cf-visual-merchandising-optimizer-using-conversion-data",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -1630,7 +1810,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:101",
+        "path": "client/src/App.jsx:104",
         "route": "/ai-tools/comparison",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -1666,7 +1846,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:106",
+        "path": "client/src/App.jsx:109",
         "route": "/ai-tools/competitor-analysis",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -1708,7 +1888,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:484",
+        "path": "server/routes/ai.js:480",
         "route": "/competitor-showroom-analysis",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -2022,7 +2202,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:84",
+        "path": "client/src/App.jsx:87",
         "route": "/conversions",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -2038,6 +2218,32 @@
         "sourceProject": "AIVirtualShowroomBuilder",
         "path": "client/src/pages/Dashboard.jsx:82",
         "route": "/conversions",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      }
+    ]
+  },
+  {
+    "name": "Custody",
+    "canonicalKey": "custody",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/custody"
+    ],
+    "sourceProjects": [
+      "AIEquipmentRentalPlatform"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/marketplace-builder-platform"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "backend/routes/governedRentals.js:7",
+        "route": "/:id/custody",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
     ]
@@ -2089,14 +2295,14 @@
       {
         "kind": "api",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:416",
+        "path": "server/routes/ai.js:412",
         "route": "/customer-journey-heatmap",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:105",
+        "path": "client/src/App.jsx:108",
         "route": "/ai-tools/customer-journey-heatmap",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -2166,6 +2372,204 @@
     ]
   },
   {
+    "name": "Demand Forecast",
+    "canonicalKey": "demand forecast",
+    "aliases": [
+      "Demand Forecasts",
+      "Forecast Demand"
+    ],
+    "kinds": [
+      "api",
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/DemandForecast",
+      "/DemandForecasts",
+      "/ai/demand-forecast",
+      "/demand-forecast",
+      "/demand-forecasts",
+      "/forecast-demand",
+      "ai/demand-forecast"
+    ],
+    "sourceProjects": [
+      "AIBakeryProductionManager",
+      "AIBreweryCraftBeverageOps",
+      "AIEquipmentRentalPlatform",
+      "AIGhostKitchenNetworkManager",
+      "AIPricingOptimizer",
+      "AISubscriptionBoxCurator",
+      "AITattooBodyArtStudioManager",
+      "AIVendingMachineNetworkManager",
+      "ai-food-flow-order"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/food-bank-pantry-manager",
+      "retail-commerce-consumer/food-flow-order",
+      "retail-commerce-consumer/marketplace-builder-platform",
+      "retail-commerce-consumer/personal-stylist",
+      "retail-commerce-consumer/pricing-optimizer",
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "server/routes/ai.js:500",
+        "route": "/demand-forecast",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/ai.js:10",
+        "route": "/demand-forecast",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:72",
+        "route": "ai/demand-forecast",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:17",
+        "route": "/ai/demand-forecast",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/DemandForecast.jsx",
+        "route": "/DemandForecast",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "backend/routes/ai.js:98",
+        "route": "/demand-forecast",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/components/Sidebar.jsx:11",
+        "route": "",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/App.jsx:112",
+        "route": "/ai/demand-forecast",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/components/Sidebar.jsx:11",
+        "route": "/ai/demand-forecast",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/pages/AICenter.jsx:9",
+        "route": "/ai/demand-forecast",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/ai.js:248",
+        "route": "/forecast-demand",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPricingOptimizer",
+        "path": "frontend/src/App.js:89",
+        "route": "/demand-forecasts",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPricingOptimizer",
+        "path": "frontend/src/components/Layout.js:26",
+        "route": "/demand-forecasts",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPricingOptimizer",
+        "path": "frontend/src/pages/Dashboard.js:193",
+        "route": "/demand-forecasts",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPricingOptimizer",
+        "path": "frontend/src/pages/DemandForecasts.js",
+        "route": "/DemandForecasts",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBakeryProductionManager",
+        "path": "backend/routes/ai.js:92",
+        "route": "/demand-forecast",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIGhostKitchenNetworkManager",
+        "path": "backend/routes/ai.js:93",
+        "route": "/demand-forecast",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGhostKitchenNetworkManager",
+        "path": "frontend/src/App.jsx:112",
+        "route": "/ai/demand-forecast",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGhostKitchenNetworkManager",
+        "path": "frontend/src/App.jsx:214",
+        "route": "/ai/demand-forecast",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGhostKitchenNetworkManager",
+        "path": "frontend/src/pages/Dashboard.jsx:49",
+        "route": "/ai/demand-forecast",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBreweryCraftBeverageOps",
+        "path": "backend/routes/ai.js:162",
+        "route": "/demand-forecast",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-food-flow-order",
+        "path": "server/src/routes/ai.ts:165",
+        "route": "/demand-forecast",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      }
+    ]
+  },
+  {
     "name": "Description Enhancer",
     "canonicalKey": "description enhancer",
     "aliases": [],
@@ -2186,7 +2590,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:98",
+        "path": "client/src/App.jsx:101",
         "route": "/ai-tools/description-enhancer",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -2299,7 +2703,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:85",
+        "path": "client/src/App.jsx:88",
         "route": "/descriptions",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -2804,7 +3208,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMarketplaceBuilderPlatform",
-        "path": "server/index.js:644",
+        "path": "server/index.js:654",
         "route": "/api/ai/fraud-detection",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -3001,7 +3405,7 @@
   },
   {
     "name": "Gap Bridges Major Auction Platforms Invaluable",
-    "canonicalKey": "auction bridges gap invaluable major platforms",
+    "canonicalKey": "auction bridge gap invaluable major platform",
     "aliases": [],
     "kinds": [
       "page"
@@ -3156,32 +3560,6 @@
     ]
   },
   {
-    "name": "Gap Limited E Commerce Platform Integration Only A Generic Integrations",
-    "canonicalKey": "a commerce e gap generic integration limited only",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap-limited-e-commerce-platform-integration-only-a-generic-integrations"
-    ],
-    "sourceProjects": [
-      "AIVirtualShowroomBuilder"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/marketplace-builder-platform"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:119",
-        "route": "/gap-limited-e-commerce-platform-integration-only-a-generic-integrations",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      }
-    ]
-  },
-  {
     "name": "Gap Limited Insurance Integration No Carrier API",
     "canonicalKey": "api carrier gap insurance integration limited no",
     "aliases": [],
@@ -3254,7 +3632,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:116",
+        "path": "client/src/App.jsx:119",
         "route": "/gap-no-ai-driven-personalized-product-recommendations",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -3287,7 +3665,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:118",
+        "path": "client/src/App.jsx:121",
         "route": "/gap-no-ai-generated-3d-model-auto-rigging-from-photos",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
@@ -3340,7 +3718,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:117",
+        "path": "client/src/App.jsx:120",
         "route": "/gap-no-ai-visual-merchandising-optimizer",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -3452,7 +3830,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:121",
+        "path": "client/src/App.jsx:123",
         "route": "/gap-no-customer-path-heatmap-visualization",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -3467,7 +3845,7 @@
   },
   {
     "name": "Gap No Fleet Analytics Utilisation Idle Time",
-    "canonicalKey": "analytics fleet gap idle no time utilisation",
+    "canonicalKey": "analytic fleet gap idle no time utilisation",
     "aliases": [],
     "kinds": [
       "api"
@@ -3590,7 +3968,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:120",
+        "path": "client/src/App.jsx:122",
         "route": "/gap-no-native-webar-webxr-platform-integration",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -3605,7 +3983,7 @@
   },
   {
     "name": "Gap No Notifications Subsystem",
-    "canonicalKey": "gap no notifications subsystem",
+    "canonicalKey": "gap no notification subsystem",
     "aliases": [],
     "kinds": [
       "api",
@@ -3629,7 +4007,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:124",
+        "path": "client/src/App.jsx:126",
         "route": "/gap-no-notifications-subsystem",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -3665,7 +4043,7 @@
   },
   {
     "name": "Gap No Notifications Subsystem No In App Messaging Surfaced",
-    "canonicalKey": "gap in messaging no notifications subsystem surfaced",
+    "canonicalKey": "gap in messaging no notification subsystem surfaced",
     "aliases": [],
     "kinds": [
       "api"
@@ -3710,7 +4088,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:122",
+        "path": "client/src/App.jsx:124",
         "route": "/gap-no-pos-inventory-sync",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -3751,7 +4129,7 @@
   },
   {
     "name": "Gap Outbound Webhooks Consignor Buyer Events",
-    "canonicalKey": "buyer consignor event gap outbound webhooks",
+    "canonicalKey": "buyer consignor event gap outbound webhook",
     "aliases": [],
     "kinds": [
       "page"
@@ -4019,17 +4397,10 @@
     "routes": [
       "/:id/generate",
       "/api/ai-center/generate",
-      "/api/ai-insights/generate",
-      "/api/bundle-recommendations/generate",
-      "/api/demand-forecasts/generate",
-      "/api/discount-optimizations/generate",
-      "/api/price-suggestions/generate",
       "/auto-po/generate",
       "/generate",
       "/invoices/generate",
       "/series/:seriesId/generate",
-      "/truck/:truckId/generate",
-      "/truck/:truckId/predictions/generate",
       "/usage-reports/generate",
       "/workout/generate"
     ],
@@ -4040,20 +4411,16 @@
       "AIGhostKitchenNetworkManager",
       "AIHotelRevenueManager",
       "AIMarketplaceBuilderPlatform",
-      "AIPricingOptimizer",
       "AIVirtualShowroomBuilder",
       "Boulevard",
-      "footTruck",
       "laundryServices",
       "pestControl"
     ],
     "consolidatedFromApps": [
       "retail-commerce-consumer/food-bank-pantry-manager",
-      "retail-commerce-consumer/food-flow-order",
       "retail-commerce-consumer/laundry-services",
       "retail-commerce-consumer/marketplace-builder-platform",
       "retail-commerce-consumer/pet-health-monitor",
-      "retail-commerce-consumer/pricing-optimizer",
       "retail-commerce-consumer/tattoo-body-art-studio-manager",
       "retail-commerce-consumer/youth-sports-league-manager"
     ],
@@ -4081,17 +4448,17 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIDanceStudioManager",
-        "path": "server/routes/ai.js:44",
-        "route": "/generate",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIFitnessCoach",
         "path": "server/routes/ai.js:7",
         "route": "/workout/generate",
         "originApp": "retail-commerce-consumer/pet-health-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "server/routes/ai.js:44",
+        "route": "/generate",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       },
       {
         "kind": "api",
@@ -4110,14 +4477,14 @@
       {
         "kind": "api",
         "sourceProject": "AIMarketplaceBuilderPlatform",
-        "path": "server/index.js:349",
+        "path": "server/index.js:359",
         "route": "/:id/generate",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
       {
         "kind": "api",
         "sourceProject": "AIMarketplaceBuilderPlatform",
-        "path": "server/index.js:559",
+        "path": "server/index.js:569",
         "route": "/api/ai-center/generate",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -4151,41 +4518,6 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIPricingOptimizer",
-        "path": "backend/server.js:1217",
-        "route": "/api/price-suggestions/generate",
-        "originApp": "retail-commerce-consumer/pricing-optimizer"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPricingOptimizer",
-        "path": "backend/server.js:1569",
-        "route": "/api/ai-insights/generate",
-        "originApp": "retail-commerce-consumer/pricing-optimizer"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPricingOptimizer",
-        "path": "backend/server.js:1993",
-        "route": "/api/demand-forecasts/generate",
-        "originApp": "retail-commerce-consumer/pricing-optimizer"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPricingOptimizer",
-        "path": "backend/server.js:2257",
-        "route": "/api/bundle-recommendations/generate",
-        "originApp": "retail-commerce-consumer/pricing-optimizer"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPricingOptimizer",
-        "path": "backend/server.js:2484",
-        "route": "/api/discount-optimizations/generate",
-        "originApp": "retail-commerce-consumer/pricing-optimizer"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIGhostKitchenNetworkManager",
         "path": "backend/routes/customFeatures.js:117",
         "route": "/auto-po/generate",
@@ -4197,20 +4529,6 @@
         "path": "server/routes/notifications.js:92",
         "route": "/generate",
         "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "footTruck",
-        "path": "backend/src/routes/ai.js:27",
-        "route": "/truck/:truckId/generate",
-        "originApp": "retail-commerce-consumer/food-flow-order"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "footTruck",
-        "path": "backend/src/routes/ai.js:839",
-        "route": "/truck/:truckId/predictions/generate",
-        "originApp": "retail-commerce-consumer/food-flow-order"
       }
     ]
   },
@@ -4617,75 +4935,188 @@
     ]
   },
   {
-    "name": "Invoices Page",
-    "canonicalKey": "invoices",
+    "name": "Items",
+    "canonicalKey": "item",
     "aliases": [
-      "Invoices View"
+      "Items Page"
     ],
     "kinds": [
+      "api",
       "page"
     ],
     "routes": [
-      "/Invoices/InvoicesView",
-      "/InvoicesPage"
+      "/:id/item",
+      "/:id/items",
+      "/:menuId/items",
+      "/ItemsPage",
+      "/categories/:categoryId/items",
+      "/items",
+      "/packages/:id/items",
+      "/prep-lists/:id/items",
+      "/public/truck/:truckId/items",
+      "/routers/items",
+      "/truck/:truckId/items"
     ],
     "sourceProjects": [
       "AIAuctionHousePlatform",
       "AICommercialCleaningOperations",
-      "homeservices"
+      "AIMenuDigitizer",
+      "AIPawnShopSecondhandDealer",
+      "GenericOrderingServiceEnhanced",
+      "ai-food-flow-order",
+      "cateringService",
+      "footTruck",
+      "laundryServices"
     ],
     "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
       "retail-commerce-consumer/commercial-cleaning-operations",
-      "retail-commerce-consumer/local-service-directory",
-      "retail-commerce-consumer/marketplace-builder-platform"
+      "retail-commerce-consumer/food-flow-order",
+      "retail-commerce-consumer/generic-ordering-service-enhanced",
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/marketplace-builder-platform",
+      "retail-commerce-consumer/recipe-meal-planner"
     ],
     "evidence": [
       {
-        "kind": "page",
+        "kind": "api",
         "sourceProject": "AICommercialCleaningOperations",
-        "path": "frontend/src/pages/InvoicesPage.js",
-        "route": "/InvoicesPage",
+        "path": "backend/routes/checklists.js:48",
+        "route": "/:id/items",
         "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
       },
       {
         "kind": "page",
-        "sourceProject": "homeservices",
-        "path": "ios-native/ServiceCrewTech/Views/Invoices/InvoicesView.swift",
-        "route": "/Invoices/InvoicesView",
-        "originApp": "retail-commerce-consumer/local-service-directory"
+        "sourceProject": "GenericOrderingServiceEnhanced",
+        "path": "backend/app/routers/items.py",
+        "route": "/routers/items",
+        "originApp": "retail-commerce-consumer/generic-ordering-service-enhanced"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/orders.js:401",
+        "route": "/:id/items",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/auctions.js:134",
+        "route": "/:id/items",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/police-reports.js:135",
+        "route": "/:id/items",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "page",
         "sourceProject": "AIAuctionHousePlatform",
-        "path": "frontend/src/pages/InvoicesPage.js",
-        "route": "/InvoicesPage",
+        "path": "frontend/src/App.js:65",
+        "route": "/items",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      }
-    ]
-  },
-  {
-    "name": "Items Page",
-    "canonicalKey": "items",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/ItemsPage"
-    ],
-    "sourceProjects": [
-      "AIAuctionHousePlatform"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/marketplace-builder-platform"
-    ],
-    "evidence": [
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAuctionHousePlatform",
+        "path": "frontend/src/pages/Dashboard.js:7",
+        "route": "/items",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
       {
         "kind": "page",
         "sourceProject": "AIAuctionHousePlatform",
         "path": "frontend/src/pages/ItemsPage.js",
         "route": "/ItemsPage",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-food-flow-order",
+        "path": "server/src/routes/groupOrder.ts:41",
+        "route": "/:id/item",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-food-flow-order",
+        "path": "server/src/routes/cart.ts:19",
+        "route": "/items",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-food-flow-order",
+        "path": "server/src/routes/menu.ts:14",
+        "route": "/items",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/menus.js:232",
+        "route": "/truck/:truckId/items",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/menus.js:257",
+        "route": "/categories/:categoryId/items",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/menus.js:385",
+        "route": "/public/truck/:truckId/items",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMenuDigitizer",
+        "path": "backend/src/routes/menu.ts:35",
+        "route": "/:menuId/items",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "cateringService",
+        "path": "backend/src/routes/kitchen.js:127",
+        "route": "/prep-lists/:id/items",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "cateringService",
+        "path": "backend/src/routes/menus.js:128",
+        "route": "/packages/:id/items",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "cateringService",
+        "path": "backend/src/routes/menus.js:159",
+        "route": "/items",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "cateringService",
+        "path": "backend/src/routes/menus.js:217",
+        "route": "/items",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "cateringService",
+        "path": "backend/src/routes/orders.js:151",
+        "route": "/:id/items",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
       }
     ]
   },
@@ -4709,7 +5140,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:99",
+        "path": "client/src/App.jsx:102",
         "route": "/ai-tools/lighting-mood",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -4744,7 +5175,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:150",
+        "path": "server/routes/ai.js:146",
         "route": "/lighting-mood-generator",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -4874,6 +5305,39 @@
         "sourceProject": "AIAuctionHousePlatform",
         "path": "backend/routes/customViews.js:96",
         "route": "/lot-values",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      }
+    ]
+  },
+  {
+    "name": "Lots",
+    "canonicalKey": "lots",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/lots"
+    ],
+    "sourceProjects": [
+      "AIAuctionHousePlatform"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/marketplace-builder-platform"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAuctionHousePlatform",
+        "path": "backend/routes/governedAuction.js:2",
+        "route": "/lots",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAuctionHousePlatform",
+        "path": "backend/routes/governedAuction.js:3",
+        "route": "/lots",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
     ]
@@ -5019,32 +5483,6 @@
     ]
   },
   {
-    "name": "Market Trends Page",
-    "canonicalKey": "market trends",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/ai/MarketTrendsPage"
-    ],
-    "sourceProjects": [
-      "AIAuctionHousePlatform"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/marketplace-builder-platform"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAuctionHousePlatform",
-        "path": "frontend/src/pages/ai/MarketTrendsPage.js",
-        "route": "/ai/MarketTrendsPage",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      }
-    ]
-  },
-  {
     "name": "Marketplace Recommendations",
     "canonicalKey": "marketplace recommendation",
     "aliases": [],
@@ -5064,7 +5502,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMarketplaceBuilderPlatform",
-        "path": "server/index.js:592",
+        "path": "server/index.js:602",
         "route": "/api/ai/marketplace-recommendations",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
@@ -5093,14 +5531,14 @@
       {
         "kind": "api",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:336",
+        "path": "server/routes/ai.js:332",
         "route": "/merchandising-optimizer",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:103",
+        "path": "client/src/App.jsx:106",
         "route": "/ai-tools/merchandising-optimizer",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -5140,7 +5578,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:80",
+        "path": "client/src/App.jsx:83",
         "route": "/models3d",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -5264,14 +5702,7 @@
       {
         "kind": "api",
         "sourceProject": "footTruck",
-        "path": "backend/src/routes/gps.js:123",
-        "route": "/nearby",
-        "originApp": "retail-commerce-consumer/food-flow-order"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "footTruck",
-        "path": "backend/src/routes/mobileNotifications.js:38",
+        "path": "backend/src/routes/gps.js:122",
         "route": "/nearby",
         "originApp": "retail-commerce-consumer/food-flow-order"
       }
@@ -5325,32 +5756,6 @@
         "sourceProject": "AIEquipmentRentalPlatform",
         "path": "backend/routes/jobBoardIntegration.js:10",
         "route": "/parse",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      }
-    ]
-  },
-  {
-    "name": "Payments Page",
-    "canonicalKey": "payments",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/PaymentsPage"
-    ],
-    "sourceProjects": [
-      "AIAuctionHousePlatform"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/marketplace-builder-platform"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAuctionHousePlatform",
-        "path": "frontend/src/pages/PaymentsPage.js",
-        "route": "/PaymentsPage",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
     ]
@@ -5582,7 +5987,7 @@
       {
         "kind": "api",
         "sourceProject": "AIWineSpiritsinventorySommelier",
-        "path": "backend/routes/ai.js:146",
+        "path": "backend/routes/ai.js:157",
         "route": "/price-optimization",
         "originApp": "retail-commerce-consumer/classifytravelersecurity"
       }
@@ -5608,7 +6013,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMarketplaceBuilderPlatform",
-        "path": "server/index.js:624",
+        "path": "server/index.js:634",
         "route": "/api/ai/pricing-advisor",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
@@ -5658,7 +6063,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:89",
+        "path": "server/routes/ai.js:85",
         "route": "/product-description-enhancer",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
@@ -5716,14 +6121,14 @@
       {
         "kind": "api",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:310",
+        "path": "server/routes/ai.js:306",
         "route": "/product-recommendations",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:102",
+        "path": "client/src/App.jsx:105",
         "route": "/ai-tools/product-recommendations",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -5746,13 +6151,15 @@
   {
     "name": "Promotions",
     "canonicalKey": "promotion",
-    "aliases": [],
+    "aliases": [
+      "Promotions Page"
+    ],
     "kinds": [
       "navigation",
       "page"
     ],
     "routes": [
-      "/api/promotions",
+      "/PromotionsPage",
       "/promotions"
     ],
     "sourceProjects": [
@@ -5797,6 +6204,13 @@
         "originApp": "retail-commerce-consumer/laundry-services"
       },
       {
+        "kind": "page",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "client/src/pages/PromotionsPage.js",
+        "route": "/PromotionsPage",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
         "kind": "navigation",
         "sourceProject": "AIVirtualShowroomBuilder",
         "path": "client/src/components/Sidebar.jsx:21",
@@ -5806,7 +6220,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:91",
+        "path": "client/src/App.jsx:94",
         "route": "/promotions",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -5839,9 +6253,16 @@
         "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
       },
       {
+        "kind": "page",
+        "sourceProject": "AIHotelRevenueManager",
+        "path": "client/src/pages/PromotionsPage.jsx",
+        "route": "/PromotionsPage",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
         "kind": "navigation",
         "sourceProject": "independentRestaurant",
-        "path": "src/components/layout/sidebar.tsx:43",
+        "path": "src/components/layout/sidebar.tsx:41",
         "route": "",
         "originApp": "retail-commerce-consumer/food-flow-order"
       },
@@ -5850,20 +6271,6 @@
         "sourceProject": "independentRestaurant",
         "path": "src/app/(dashboard)/promotions/page.tsx",
         "route": "/promotions",
-        "originApp": "retail-commerce-consumer/food-flow-order"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "independentRestaurant",
-        "path": "src/lib/assistant-tools.ts:58",
-        "route": "/api/promotions",
-        "originApp": "retail-commerce-consumer/food-flow-order"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "independentRestaurant",
-        "path": "src/lib/assistant-tools.ts:76",
-        "route": "/api/promotions",
         "originApp": "retail-commerce-consumer/food-flow-order"
       }
     ]
@@ -5952,11 +6359,9 @@
     ],
     "sourceProjects": [
       "AIMarketplaceBuilderPlatform",
-      "GenericOrderingServiceEnhanced",
-      "footTruck"
+      "GenericOrderingServiceEnhanced"
     ],
     "consolidatedFromApps": [
-      "retail-commerce-consumer/food-flow-order",
       "retail-commerce-consumer/generic-ordering-service-enhanced",
       "retail-commerce-consumer/marketplace-builder-platform"
     ],
@@ -5971,16 +6376,9 @@
       {
         "kind": "api",
         "sourceProject": "AIMarketplaceBuilderPlatform",
-        "path": "server/index.js:380",
+        "path": "server/index.js:390",
         "route": "/:id/publish",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "footTruck",
-        "path": "backend/src/routes/social.js:113",
-        "route": "/:id/publish",
-        "originApp": "retail-commerce-consumer/food-flow-order"
       }
     ]
   },
@@ -6121,77 +6519,6 @@
     ]
   },
   {
-    "name": "Results",
-    "canonicalKey": "result",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/results"
-    ],
-    "sourceProjects": [
-      "AIBreweryCraftBeverageOps",
-      "AICarWashChainOptimizer",
-      "AICemeteryMemorialParkManager",
-      "AIDaycareOperationsPlatform",
-      "AIVirtualShowroomBuilder",
-      "laundryServices"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/cemetery-memorial-park-manager",
-      "retail-commerce-consumer/commercial-cleaning-operations",
-      "retail-commerce-consumer/food-flow-order",
-      "retail-commerce-consumer/generic-ordering-service-enhanced",
-      "retail-commerce-consumer/laundry-services",
-      "retail-commerce-consumer/marketplace-builder-platform"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "laundryServices",
-        "path": "backend/src/routes/ai.js:1133",
-        "route": "/results",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDaycareOperationsPlatform",
-        "path": "server/routes/aiFeatures.js:312",
-        "route": "/results",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AICemeteryMemorialParkManager",
-        "path": "server/routes/aiNew.js:472",
-        "route": "/results",
-        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AICarWashChainOptimizer",
-        "path": "backend/src/routes/aiNew.js:463",
-        "route": "/results",
-        "originApp": "retail-commerce-consumer/generic-ordering-service-enhanced"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:32",
-        "route": "/results",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIBreweryCraftBeverageOps",
-        "path": "backend/routes/ai.js:534",
-        "route": "/results",
-        "originApp": "retail-commerce-consumer/food-flow-order"
-      }
-    ]
-  },
-  {
     "name": "Return Inspection",
     "canonicalKey": "inspection return",
     "aliases": [],
@@ -6302,7 +6629,10 @@
     "canonicalKey": "review",
     "aliases": [
       "Review",
-      "Review Detail"
+      "Review Detail",
+      "Reviews List",
+      "Reviews Page",
+      "Reviews View"
     ],
     "kinds": [
       "api",
@@ -6310,17 +6640,24 @@
       "page"
     ],
     "routes": [
+      "/:claimId/reviews",
       "/:id/review",
       "/ReviewDetail",
       "/Reviews",
+      "/Reviews/ReviewsView",
+      "/ReviewsPage",
       "/admin/reviews",
       "/bulk/reviews",
       "/dashboard/reviews",
+      "/dispositions/:dispositionId/review",
+      "/documents/:documentId/reviews",
       "/fair-play/review",
       "/features/Reviews",
       "/listings/:id/reviews",
+      "/plans/:id/review",
       "/reviews",
       "/reviews/ReviewDetail",
+      "/reviews/ReviewsList",
       "/seed/reviews"
     ],
     "sourceProjects": [
@@ -6336,7 +6673,9 @@
       "ai-food-flow-order",
       "beautyhqio",
       "hairSalon",
-      "localServiceDirectory"
+      "laundryServices",
+      "localServiceDirectory",
+      "pestControl"
     ],
     "consolidatedFromApps": [
       "retail-commerce-consumer/classifytravelersecurity",
@@ -6351,6 +6690,27 @@
       "retail-commerce-consumer/youth-sports-league-manager"
     ],
     "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/App.js:171",
+        "route": "/reviews",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/pages/Dashboard.js:25",
+        "route": "/reviews",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/pages/features/Reviews.js",
+        "route": "/features/Reviews",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
       {
         "kind": "api",
         "sourceProject": "AISalonSpaBookingOptimizer",
@@ -6387,25 +6747,18 @@
         "originApp": "retail-commerce-consumer/laundry-services"
       },
       {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/App.js:171",
-        "route": "/reviews",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/damageClaims.js:185",
+        "route": "/:claimId/reviews",
+        "originApp": "retail-commerce-consumer/laundry-services"
       },
       {
         "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/pages/Dashboard.js:25",
-        "route": "/reviews",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/pages/features/Reviews.js",
-        "route": "/features/Reviews",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "client/src/pages/ReviewsPage.js",
+        "route": "/ReviewsPage",
+        "originApp": "retail-commerce-consumer/laundry-services"
       },
       {
         "kind": "navigation",
@@ -6431,7 +6784,7 @@
       {
         "kind": "navigation",
         "sourceProject": "localServiceDirectory",
-        "path": "src/components/layout/DashboardSidebar.tsx:25",
+        "path": "src/components/layout/DashboardSidebar.tsx:24",
         "route": "",
         "originApp": "retail-commerce-consumer/local-service-directory"
       },
@@ -6441,6 +6794,20 @@
         "path": "src/app/(dashboard)/dashboard/reviews/page.tsx",
         "route": "/dashboard/reviews",
         "originApp": "retail-commerce-consumer/local-service-directory"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "beautyhqio",
+        "path": "BeautyHQ-iOS/BeautyHQ/Views/Reviews/ReviewsView.swift",
+        "route": "/Reviews/ReviewsView",
+        "originApp": "retail-commerce-consumer/local-service-directory"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFitnessCoach",
+        "path": "server/routes/coachingWorkflow.js:41",
+        "route": "/plans/:id/review",
+        "originApp": "retail-commerce-consumer/pet-health-monitor"
       },
       {
         "kind": "api",
@@ -6455,6 +6822,83 @@
         "path": "backend/src/routes/extensions.js:299",
         "route": "/fair-play/review",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:112",
+        "route": "/dispositions/:dispositionId/review",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:78",
+        "route": "/documents/:documentId/reviews",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/pages/ReviewDetail.jsx",
+        "route": "/ReviewDetail",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/components/Sidebar.jsx:37",
+        "route": "",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/App.jsx:107",
+        "route": "/reviews",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/components/Sidebar.jsx:37",
+        "route": "/reviews",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "frontend/src/pages/Reviews.jsx",
+        "route": "/Reviews",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIVirtualShowroomBuilder",
+        "path": "client/src/components/Sidebar.jsx:22",
+        "route": "",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVirtualShowroomBuilder",
+        "path": "client/src/App.jsx:95",
+        "route": "/reviews",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVirtualShowroomBuilder",
+        "path": "client/src/components/Sidebar.jsx:22",
+        "route": "/reviews",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVirtualShowroomBuilder",
+        "path": "client/src/pages/Dashboard.jsx:72",
+        "route": "/reviews",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
       {
         "kind": "api",
@@ -6506,73 +6950,24 @@
         "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
-        "kind": "page",
-        "sourceProject": "AIEquipmentRentalPlatform",
-        "path": "frontend/src/pages/ReviewDetail.jsx",
-        "route": "/ReviewDetail",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
         "kind": "navigation",
-        "sourceProject": "AIEquipmentRentalPlatform",
-        "path": "frontend/src/components/Sidebar.jsx:37",
+        "sourceProject": "AITravelItineraryPlanner",
+        "path": "frontend/src/components/Sidebar.js:33",
         "route": "",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIEquipmentRentalPlatform",
-        "path": "frontend/src/App.jsx:107",
-        "route": "/reviews",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIEquipmentRentalPlatform",
-        "path": "frontend/src/components/Sidebar.jsx:37",
-        "route": "/reviews",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIEquipmentRentalPlatform",
-        "path": "frontend/src/pages/Reviews.jsx",
-        "route": "/Reviews",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/components/Sidebar.jsx:22",
-        "route": "",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:92",
-        "route": "/reviews",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/components/Sidebar.jsx:22",
-        "route": "/reviews",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/pages/Dashboard.jsx:72",
-        "route": "/reviews",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
       },
       {
         "kind": "page",
         "sourceProject": "AIHotelRevenueManager",
         "path": "client/src/App.jsx:172",
         "route": "/reviews",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHotelRevenueManager",
+        "path": "client/src/pages/ReviewsPage.jsx",
+        "route": "/ReviewsPage",
         "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
       },
       {
@@ -6597,11 +6992,11 @@
         "originApp": "retail-commerce-consumer/food-flow-order"
       },
       {
-        "kind": "navigation",
-        "sourceProject": "AITravelItineraryPlanner",
-        "path": "frontend/src/components/Sidebar.js:33",
-        "route": "",
-        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+        "kind": "page",
+        "sourceProject": "ai-food-flow-order",
+        "path": "src/pages/reviews/ReviewsList.tsx",
+        "route": "/reviews/ReviewsList",
+        "originApp": "retail-commerce-consumer/food-flow-order"
       }
     ]
   },
@@ -6682,7 +7077,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:97",
+        "path": "client/src/App.jsx:100",
         "route": "/ai-tools/room-layout",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -6717,7 +7112,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:48",
+        "path": "server/routes/ai.js:44",
         "route": "/room-layout-optimizer",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -6807,7 +7202,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:104",
+        "path": "client/src/App.jsx:107",
         "route": "/ai-tools/seasonal-layout",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -6842,7 +7237,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:363",
+        "path": "server/routes/ai.js:359",
         "route": "/seasonal-layout-recommendation",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -6875,7 +7270,7 @@
       {
         "kind": "api",
         "sourceProject": "AIMarketplaceBuilderPlatform",
-        "path": "server/index.js:608",
+        "path": "server/index.js:618",
         "route": "/api/ai/seller-match",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
@@ -6991,7 +7386,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:251",
+        "path": "server/routes/ai.js:247",
         "route": "/showroom-comparison",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -7045,6 +7440,32 @@
         "sourceProject": "AIAuctionHousePlatform",
         "path": "frontend/src/pages/ai/SimilarityMatcherPage.js",
         "route": "/ai/SimilarityMatcherPage",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      }
+    ]
+  },
+  {
+    "name": "State",
+    "canonicalKey": "state",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/state"
+    ],
+    "sourceProjects": [
+      "AIEquipmentRentalPlatform"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/marketplace-builder-platform"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIEquipmentRentalPlatform",
+        "path": "backend/routes/governedRentals.js:5",
+        "route": "/:id/state",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
     ]
@@ -7200,7 +7621,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:86",
+        "path": "client/src/App.jsx:89",
         "route": "/styles",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -7246,9 +7667,11 @@
     ],
     "sourceProjects": [
       "AIBreweryCraftBeverageOps",
+      "AIClassifytravelersecurity",
       "AIEquipmentRentalPlatform"
     ],
     "consolidatedFromApps": [
+      "retail-commerce-consumer/classifytravelersecurity",
       "retail-commerce-consumer/food-flow-order",
       "retail-commerce-consumer/marketplace-builder-platform"
     ],
@@ -7266,6 +7689,13 @@
         "path": "backend/routes/whiteLabel.js:9",
         "route": "/tenants",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIClassifytravelersecurity",
+        "path": "backend/routes/governedScreening.js:6",
+        "route": "/tenants",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
       },
       {
         "kind": "api",
@@ -7303,7 +7733,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:90",
+        "path": "client/src/App.jsx:93",
         "route": "/themes",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -7422,7 +7852,6 @@
     "name": "Valuation",
     "canonicalKey": "valuation",
     "aliases": [
-      "Valuation History",
       "Valuation Page"
     ],
     "kinds": [
@@ -7430,7 +7859,6 @@
       "page"
     ],
     "routes": [
-      "/:id/valuation-history",
       "/:id/valuations",
       "/ai/ValuationPage",
       "/ai/valuation",
@@ -7477,12 +7905,57 @@
         "path": "frontend/src/pages/ai/ValuationPage.js",
         "route": "/ai/ValuationPage",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Valuation History",
+    "canonicalKey": "history valuation",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/valuation-history"
+    ],
+    "sourceProjects": [
+      "AIAuctionHousePlatform"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/marketplace-builder-platform"
+    ],
+    "evidence": [
       {
         "kind": "api",
         "sourceProject": "AIAuctionHousePlatform",
         "path": "backend/routes/lots.js:271",
         "route": "/:id/valuation-history",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      }
+    ]
+  },
+  {
+    "name": "Verification",
+    "canonicalKey": "verification",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/bidders/:userId/verification"
+    ],
+    "sourceProjects": [
+      "AIAuctionHousePlatform"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/marketplace-builder-platform"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAuctionHousePlatform",
+        "path": "backend/routes/governedAuction.js:4",
+        "route": "/bidders/:userId/verification",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
     ]
@@ -7507,7 +7980,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "client/src/App.jsx:100",
+        "path": "client/src/App.jsx:103",
         "route": "/ai-tools/visitor-behavior",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },
@@ -7542,7 +8015,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVirtualShowroomBuilder",
-        "path": "server/routes/ai.js:199",
+        "path": "server/routes/ai.js:195",
         "route": "/visitor-behavior-analyzer",
         "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       },

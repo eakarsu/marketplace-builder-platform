@@ -11,10 +11,10 @@
     "AIMarketplaceBuilderPlatform",
     "AIVirtualShowroomBuilder"
   ],
-  "featureCount": 196,
-  "candidateFeatureCount": 302,
-  "eliminatedSimilarFeatures": 106,
-  "evidenceCount": 496,
+  "featureCount": 198,
+  "candidateFeatureCount": 323,
+  "eliminatedSimilarFeatures": 125,
+  "evidenceCount": 550,
   "aiPageCount": 1,
   "sourceAIPageCount": 1,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
@@ -25,6 +25,6 @@
     "seededTables": 48,
     "seededRows": 734
   },
-  "visibleFeatureCount": 42,
+  "visibleFeatureCount": 45,
   "featureVisibilityMode": "seeded-or-ai"
 }
