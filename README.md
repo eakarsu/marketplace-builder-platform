@@ -3,7 +3,7 @@
 Industry: **Retail, Commerce & Consumer**  
 Specialization: **Marketplace Builder Platform**
 
-This standalone application consolidates source-backed capabilities into 233 optimized features, including 100 visible data-backed or AI-enabled views. Its public demo SQLite database contains 734 sanitized source rows across 48 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 233 optimized features, including all 233 source-backed feature views. Its public demo SQLite database contains 734 sanitized source rows across 48 imported tables and 120 operational workflow records.
 
 ## Run locally
 
